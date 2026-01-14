@@ -1,0 +1,7 @@
+Les fonctions d’agrégation en SQL permettent de résumer rapidement de grandes quantités de données en calculant des totaux (COUNT), des moyennes (AVG), des minimums ou maximums (MIN, MAX) et d’autres statistiques pertinentes. Couplées avec GROUP BY, elles donnent la possibilité de produire des rapports par catégorie, comme le nombre d’emprunts par abonné ou le total d’ouvrages par auteur. Cela transforme des données brutes en informations exploitables pour la prise de décision.
+
+La clause HAVING complète GROUP BY en filtrant les groupes selon une condition, contrairement à WHERE qui filtre les lignes individuelles. Par exemple, on peut identifier uniquement les abonnés les plus actifs ou les auteurs ayant écrit plus de cinq ouvrages.
+
+Les CTE (Common Table Expressions) facilitent la lisibilité et la modularité des requêtes complexes. Elles permettent de créer des sous-requêtes réutilisables, simplifiant les calculs intermédiaires comme la moyenne d’emprunts par auteur ou la détermination des tops ouvrages mensuels. L’usage des CTE évite les sous-requêtes imbriquées trop longues et rend le SQL plus maintenable.
+
+En combinant agrégations, GROUP BY, HAVING et CTE, il devient possible de générer des rapports détaillés et dynamiques qui répondent aux besoins métiers : suivi d’activité, statistiques sur les utilisateurs et les ouvrages, identification des tendances et performance globale de la bibliothèque. Ces outils sont essentiels pour produire des indicateurs fiables et exploitables à partir de la base de données relationnelle.
